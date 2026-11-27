@@ -6,7 +6,7 @@ Astrée Agent is an always-on assistant for law firms that runs on the lawyer's 
 
 **It never does anything outside the firm without the lawyer's explicit approval.**
 
-**Status:** working prototype in active development, evaluated on a synthetic law firm. It holds no client data and is not yet sold.
+**Status:** functional and in active development, evaluated on a synthetic law firm. It holds no client data and is not yet sold.
 
 ## The problem
 
